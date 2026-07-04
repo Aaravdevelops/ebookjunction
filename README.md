@@ -67,6 +67,6 @@ This project is open source and available under the [MIT License](LICENSE).
 
 ## 📞 Contact
 
-Aarav - [@AaravDevelops](https://github.com/Aaravdevelops) - Contactaaravat@fearlessmails.com
+Aarav - [@AaravDevelops](https://github.com/Aaravdevelops) - aaravdevelops@therategmail.com
 
 Project Link: [https://github.com/Aaravdevelops/ebookjunction](https://github.com/Aaravdevelops/ebookjunction)
